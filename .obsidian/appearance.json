@@ -4,5 +4,6 @@
   "cssTheme": "Blue Topaz",
   "floatingNavigation": false,
   "showRibbon": false,
-  "showViewHeader": true
+  "showViewHeader": true,
+  "nativeMenus": false
 }
